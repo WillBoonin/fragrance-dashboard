@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+my_collection.json
+# 32MB, too big for GitHub web upload; the app uses fra_names.csv (see prepare_data.py)
+FragranceData/fra_perfumes.csv
